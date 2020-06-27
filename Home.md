@@ -1,1 +1,3 @@
-Welcome to the ffxiv-datamining-cn wiki!
+[About](About-en)
+
+[关于此项目](About-zh)
